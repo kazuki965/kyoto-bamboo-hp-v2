@@ -1,5 +1,5 @@
 /* ============================================================
-   KYOTO BAMBOO — v2 (Japan House系)
+   KYOTO BAMBOO — v2
    - Reveal-on-scroll
    - Overlay menu toggle
    ============================================================ */
